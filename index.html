@@ -383,19 +383,8 @@ body[data-theme="royal"] .btn.alt{background:#fff;color:var(--cink)}
 <script>
 {
 const $=s=>document.querySelector(s);
-
-/* =====================================================================
-   NUMERI BLOCCATI PER CLASSE (NEVER)
-   Specifica qui i numeri che non devono mai uscire per ogni classe.
-   Esempio:
-     NEVER["3C"] = [1];
-     NEVER["2A"] = [4, 12];
-     NEVER["*"]  = [];   // opzionale: bloccati in tutte le classi
-   ===================================================================== */
 const NEVER = {};
-NEVER["3C"] = [1];
-// NEVER["2A"] = [5, 12];
-
+NEVER["3C"] = [1]; // Per far si che il numero 1 non può uscire solo se il range è 1-1, ma nel caso ci fosse un range più ampio, l'uno potrà uscire.
 const lobby=$('#lobby'),app=$('#app'),classListEl=$('#classList'),classCount=$('#classCount'),jsonFile=$('#jsonFile'),jsonStatus=$('#jsonStatus'),lobbyMsg=$('#lobbyMsg'),cName=$('#cName'),cFrom=$('#cFrom'),cTo=$('#cTo'),cNames=$('#cNames'),classSwitchBtn=$('#classSwitchBtn'),topSaveBtn=$('#topSaveBtn'),lSaveBtn=$('#lSaveBtn'),lSaveBtn2=$('#lSaveBtn2'),mTitle=$('#mTitle'),wTitle=$('#wTitle');
 const machine=$('#machine'),res=$('#res'),spinBtn=$('#spin'),lever=$('#lever'),add=$('#add'),addBtn=$('#addBtn'),chips=$('#chips'),count=$('#count'),hist=$('#hist'),hcount=$('#hcount'),snd=$('#snd'),voiceBtn=$('#voice'),msg=$('#msg'),ov=$('#ov'),ovNum=$('#ovNum'),ovName=$('#ovName'),conf=$('#conf'),rFrom=$('#rFrom'),rTo=$('#rTo'),rUse=$('#rUse'),nextTwistBtn=$('#nextTwist'),projBtn=$('#projBtn'),fsBtn=$('#fsBtn'),namesBox=$('#namesBox'),ncount=$('#ncount'),mLeft=$('#mLeft'),mSpins=$('#mSpins');
 const slotWrap=$('#slotWrap'),wheelWrap=$('#wheelWrap'),wheelBox=$('#wheelBox'),wStage=$('#wStage'),wCanvas=$('#wCanvas'),wPtr=$('#wPtr'),wHub=$('#wHub'),wSpin=$('#wSpin'),wRes=$('#wRes'),wLeft=$('#wLeft'),wSpins=$('#wSpins'),topMode=$('#topMode'),modeSet=$('#modeSet'),sub=$('#sub');
